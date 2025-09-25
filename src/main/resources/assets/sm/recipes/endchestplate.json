@@ -1,0 +1,24 @@
+{
+    "type": "minecraft:crafting_shaped",
+   
+    "pattern":
+    [
+        "C C",
+        "CCC",
+        "CCC"
+    ],
+   
+    "key":
+    {
+        "C":
+        {
+            "item": "sm:end_ingot"
+        }
+    },
+   
+    "result":
+    {
+        "item": "sm:end_chestplate",
+        "count": 1
+    }
+}

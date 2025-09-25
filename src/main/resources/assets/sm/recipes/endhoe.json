@@ -1,0 +1,26 @@
+{
+    "type": "minecraft:crafting_shaped",
+   
+    "pattern":
+    [
+        "CC ",
+        " S ",
+        " S "
+    ],
+   
+    "key":
+    {
+        "C": {
+            "item": "sm:end_ingot"
+    },
+        "S": {
+            "item": "minecraft:blaze_rod"
+            }
+    },
+   
+    "result":
+    {
+        "item": "sm:end_hoe",
+        "count": 1
+    }
+}

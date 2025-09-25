@@ -1,0 +1,26 @@
+{
+    "type": "minecraft:crafting_shaped",
+   
+    "pattern":
+    [
+        "CC ",
+        " S ",
+        " S "
+    ],
+   
+    "key":
+    {
+        "C": {
+            "item": "sm:copper_ingot"
+    },
+        "S": {
+            "item": "minecraft:stick"
+            }
+    },
+   
+    "result":
+    {
+        "item": "sm:copper_hoe",
+        "count": 1
+    }
+}

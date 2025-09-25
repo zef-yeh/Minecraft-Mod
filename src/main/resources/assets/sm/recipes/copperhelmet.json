@@ -1,0 +1,24 @@
+{
+    "type": "minecraft:crafting_shaped",
+   
+    "pattern":
+    [
+        "CCC",
+        "C C",
+        "   "
+    ],
+   
+    "key":
+    {
+        "C":
+        {
+            "item": "sm:copper_ingot"
+        }
+    },
+   
+    "result":
+    {
+        "item": "sm:copper_helmet",
+        "count": 1
+    }
+}
